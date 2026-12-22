@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{75D22BD9-4CD6-46A4-9704-AF3415331052}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RepoDoktor", "src\RepoDoktor\RepoDoktor.csproj", "{B21071D2-3A6C-44BF-8C97-EF9D236BD9CB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{7EAA379D-751A-4F48-9850-E621B2D63E9F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RepoDoktor.Tests", "tests\RepoDoktor.Tests\RepoDoktor.Tests.csproj", "{6B881913-382E-4CDA-A2CA-2EDE383B3228}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B21071D2-3A6C-44BF-8C97-EF9D236BD9CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B21071D2-3A6C-44BF-8C97-EF9D236BD9CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B21071D2-3A6C-44BF-8C97-EF9D236BD9CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B21071D2-3A6C-44BF-8C97-EF9D236BD9CB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B881913-382E-4CDA-A2CA-2EDE383B3228}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B881913-382E-4CDA-A2CA-2EDE383B3228}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B881913-382E-4CDA-A2CA-2EDE383B3228}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B881913-382E-4CDA-A2CA-2EDE383B3228}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B21071D2-3A6C-44BF-8C97-EF9D236BD9CB} = {75D22BD9-4CD6-46A4-9704-AF3415331052}
+		{6B881913-382E-4CDA-A2CA-2EDE383B3228} = {7EAA379D-751A-4F48-9850-E621B2D63E9F}
+	EndGlobalSection
+EndGlobal
